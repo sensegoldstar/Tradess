@@ -147,6 +147,16 @@ TradeTab:CreateButton({
   	end    
 })
 
+TradeTab:CreateButton({
+	Name = "Set Garo",
+	Callback = function()
+        fireItems({
+            {"Monster Pulse", 20}, {"Galaxy Shard", 50}, {"Star Mark", 80}, {"Cosmic Essence", 120},
+        })
+        notify('✅ Garo — ใส่ครบแล้ว')
+  	end    
+})
+
 -- ============================================================
 -- Dio Set Tab
 -- ============================================================
